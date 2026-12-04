@@ -1,4 +1,4 @@
-Аналіз код-рев'ю (cloud-lab-kuryliak)
+Аналіз код-рев'ю (LR11Kuryliak)
 
 Open In Colab
 
