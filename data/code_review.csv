@@ -1,0 +1,37 @@
+reviewer,comments_count,duration_min,outcome,language
+reviewer_5,6,24,Changes requested,C
+reviewer_4,11,44,Changes requested,SQL
+reviewer_3,10,41,Changes requested,SQL
+reviewer_2,2,20,Approved,C
+reviewer_1,0,12,Approved,Java
+reviewer_5,8,32,Rejected,C
+reviewer_5,3,24,Approved,SQL
+reviewer_5,1,8,Approved,Python
+reviewer_4,8,34,Changes requested,Python
+reviewer_3,2,10,Approved,JavaScript
+reviewer_5,0,16,Approved,Java
+reviewer_3,4,18,Approved,Java
+reviewer_2,10,37,Rejected,JavaScript
+reviewer_3,0,5,Approved,C
+reviewer_1,0,6,Approved,SQL
+reviewer_5,4,30,Approved,JavaScript
+reviewer_2,12,53,Rejected,Python
+reviewer_5,7,31,Changes requested,SQL
+reviewer_4,6,23,Changes requested,C
+reviewer_2,12,51,Rejected,JavaScript
+reviewer_1,6,15,Changes requested,Java
+reviewer_5,3,19,Approved,SQL
+reviewer_1,0,7,Approved,Java
+reviewer_3,4,33,Approved,C
+reviewer_1,6,23,Approved,C
+reviewer_1,3,15,Approved,Java
+reviewer_1,6,32,Changes requested,C
+reviewer_4,1,8,Approved,Java
+reviewer_3,6,34,Approved,Java
+reviewer_1,9,34,Rejected,SQL
+reviewer_4,0,8,Approved,C
+reviewer_2,4,21,Approved,Java
+reviewer_3,3,15,Approved,Python
+reviewer_2,7,37,Changes requested,Java
+reviewer_3,0,14,Approved,Python
+reviewer_3,1,12,Approved,C
